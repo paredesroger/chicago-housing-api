@@ -1,0 +1,28 @@
+# Python environment
+.venv/
+env/
+venv/
+bin/
+lib/
+share/
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local model artifacts
+# src/model.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Terraform state (Crucial for MLOps)
+.terraform/
+*.tfstate
+*.tfstate.backup
